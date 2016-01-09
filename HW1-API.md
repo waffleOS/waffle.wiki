@@ -55,20 +55,30 @@ int execute_commands(cmd **commands, int n);
 ```c
 /* unit_tests.c */
 
-/* Print out tokens in array */ 
+/* Print out tokens in array. */ 
 void print_tokens(token **tokens, int n);
 
-/* Print out commands in array */ 
+/* Print out commands in array. */ 
 void print_commands(cmd **commands, int n);
 
-/* Test tokenize function */
+/* Test tokenize function and returns status of test. */
 int test_tokenize(char *test_str);
 
 /* 
  * Unit test parse function
  * Tests the parse function given a specified
- * array of tokens. 
+ * array of tokens and returns the status of the test.
  */
-int unit_test_parse(token **tokens)
+int unit_test_parse(token **tokens); 
+
+/* Integration test of tokenize and parse. */
+int int_test_parse(char *test_str) {
+    /* Sample implementation */
+    int token_status = test_tokenize(test_str);
+    if (token_status == TOKEN_GOOD) {
+        /* TODO: set up tokens using tokenize and a buffer. */
+        int cmd_status = unit_test_parse(tokens);
+    }
+}
 ```
 
