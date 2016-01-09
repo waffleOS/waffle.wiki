@@ -46,7 +46,7 @@ cmd **parse(token **tokens, int *num_commands);
 void print_prompt();
     
 /* Executes and returns status of execution. */
-int execute_commands(int n, cmd **commands);
+int execute_commands(cmd **commands, int n);
 ```
 
 ## Testing
