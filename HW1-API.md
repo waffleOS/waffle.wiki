@@ -26,16 +26,18 @@ typedef struct {
 int buffer_input(char *buf);
 
 /* 
- * Allocates and fills an array of tokens, and passes the
- * number by reference. 
+ * Takes in an ASCII null terminated character array, and 
+ * allocates/fills an array of tokens, and passes the
+ * number by reference.  
  */
 token **tokenize(char *buf, int *num_tokens);
 
 /*
- * Allocates and fills an array of commands and passes the
- * number by reference.
+ * Takes in an array of token pointers and the size of the
+ * array and allocates/fills an array of commands and passes 
+ * the number by reference.
  */
-cmd **parse(token **tokens, int *num_commands);
+cmd **parse(token **tokens, int num_tokens, int *num_commands);
 ```
 
 ## Execute shell
@@ -61,5 +63,12 @@ void print_commands(cmd **commands, int n);
 
 /* Test tokenize function */
 int test_tokenize(char *test_str);
+
+/* 
+ * Unit test parse function
+ * Tests the parse function given a specified
+ * array of tokens. 
+ */
+int unit_test_parse(token **tokens)
 ```
 
