@@ -22,7 +22,10 @@ typedef struct {
 ```c
 /* parser.h */
 
-/* Fills a buffer with user input (doesn't allocate) */
+/* 
+ * Fills a buffer with user input (doesn't allocate)
+ * and returns the status. 
+ */
 int buffer_input(char *buf);
 
 /* 
