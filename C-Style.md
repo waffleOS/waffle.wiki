@@ -3,12 +3,12 @@ Put any style rules here for consistency in our CS 124 implementation.
 
 ## Commenting
 ```c
-/*
+/**
  * my_file.c
  * Contains functions and structs to foo a bar.
  */
 
-/*
+/**
  * int my_func(int foo, bar *baz)
  * Takes a foo and makes a bar. (One line)
  *
@@ -21,7 +21,7 @@ Put any style rules here for consistency in our CS 124 implementation.
 
 /* One-line comment. */
 
-/*
+/**
  * Multi-line comment.
  */
 ```
