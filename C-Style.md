@@ -28,7 +28,7 @@ Put any style rules here for consistency in our CS 124 implementation.
 
 ## Pointers and memory allocation
 ```c
-int *array;
+int *array; /* Asterisk with variable name. */
 ```
 
 ## Indentation
