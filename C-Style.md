@@ -38,6 +38,11 @@ int function() {
     for (i = 0; i < N; i++) {
         foo();
     }
+
+    if () { 
+    }
+    else {
+    }
 }
 ```
 
