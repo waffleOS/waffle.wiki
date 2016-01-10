@@ -15,7 +15,7 @@ typedef struct {
     char *output; /* NULL if stdout. */
     char *error; /* NULL if stderr. */ 
     int argc;
-    char **argv; /* NULL if no arguments. */
+    char **argv; 
 } cmd;
 ```
 
