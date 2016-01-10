@@ -66,7 +66,7 @@ void print_tokens(token **tokens, int n);
 void print_commands(cmd **commands, int n);
 
 /* Test tokenize function and returns status of test. */
-int test_tokenize(char *test_str);
+int test_tokenize(char *test_str, int expected_num_tkns);
 
 /* 
  * Unit test parse function
