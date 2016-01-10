@@ -57,7 +57,7 @@ int execute_commands(cmd **commands, int n);
 
 ## Testing
 ```c
-/* unit_tests.c */
+/* parser_tests.c */
 
 /* Print out tokens in array. */ 
 void print_tokens(token **tokens, int n);
