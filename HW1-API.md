@@ -11,10 +11,11 @@ typedef struct {
 } token;
 
 typedef struct {
-    int input;
-    int output;
+    char *input;  /* NULL if stdin. */
+    char *output; /* NULL if stdout. */
+    char *error; /* NULL if stderr. */ 
     int argc;
-    char **argv;
+    char **argv; /* NULL if no arguments. */
 } cmd;
 ```
 
